@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>נעמי אדלר · מודעות לאישור · סבב 2</title>
+<style>
+@font-face{font-family:'Leon';src:url(fonts/Leon-Regular.woff2) format('woff2');font-weight:300 500;font-display:swap}
+@font-face{font-family:'Leon';src:url(fonts/Leon-Heavy.woff2) format('woff2');font-weight:600 900;font-display:swap}
+@font-face{font-family:'Polin';src:url(fonts/Polin-Regular.woff2) format('woff2');font-weight:300 500;font-display:swap}
+@font-face{font-family:'Polin';src:url(fonts/Polin-Extrabold.woff2) format('woff2');font-weight:600 900;font-display:swap}
+:root{
+  --ink:#011E28;--ink2:#0A2E3B;--ink3:#123F50;
+  --pink:#C5F4FE;--pink2:#A1D8ED;--sage:#A1D8ED;--sage2:#DDEFF5;
+  --gold:#123F50;--gold2:#D6EEF5;
+  --paper:#F4FBFD;--white:#fff;
+  --muted:#4A6470;--line:rgba(1,30,40,.12);--ok:#127a52;--warn:#b26a00;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Polin',Arial,sans-serif;font-size:18px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Leon','Polin',sans-serif;font-weight:800;line-height:1.2;margin:0}
+b,strong{font-weight:800}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#fff;border-bottom:1px solid rgba(197,244,254,.15)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px}
+.logo{height:24px;width:auto}
+.where{display:flex;align-items:baseline;gap:10px;color:var(--sage);font-size:15px}
+.where b{color:#fff;font-size:16px}
+.prog{list-style:none;margin:0;padding:0 0 12px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.prog li button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;font:600 13px 'Polin';color:rgba(197,244,254,.6);padding-top:9px;border-top:5px solid rgba(197,244,254,.2);border-radius:2px;text-align:right}
+.prog li.done button{border-color:var(--sage);color:var(--sage)}
+.prog li.cur button{border-color:var(--pink);color:#fff}
+.prog li button:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+
+/* hero */
+.hero{background:var(--ink);color:#fff;padding:56px 0 70px}
+.eyebrow{display:inline-block;font-size:14px;color:var(--gold2);border:1px solid rgba(197,244,254,.45);padding:4px 14px;border-radius:999px}
+.hero h1{font-size:clamp(38px,6vw,64px);margin:18px 0 14px;line-height:.95}
+.hero h1 span{color:var(--pink2)}
+.hero p{max-width:640px;color:#d6eef5;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:28px;font-size:15px;color:var(--sage)}
+.phead{background:var(--ink);color:#fff;padding:40px 0 44px}
+.phead h1{font-size:clamp(32px,5vw,50px);margin:12px 0 8px}
+.phead p{margin:0;color:#d6eef5}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-38px;position:relative}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;box-shadow:0 10px 30px -18px rgba(1,30,40,.35)}
+.card small{display:block;color:var(--muted);font-size:14px}
+.card b{display:block;font-family:'Leon';font-size:30px;line-height:1.15;margin:4px 0 2px}
+.card span{font-size:14px;color:var(--muted)}
+
+/* sections */
+section.s{padding:56px 0 8px}
+.s-head{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.s h2{font-size:clamp(28px,4vw,38px)}
+.lead{font-size:20px;margin:0 0 18px}
+.box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin:14px 0}
+.box h3{font-size:22px;margin-bottom:8px}
+.box p{margin:0 0 10px}.box p:last-child{margin:0}
+ul.clean{list-style:none;padding:0;margin:0}
+ul.clean li{position:relative;padding-inline-start:28px;margin:8px 0}
+ul.clean li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:12px;height:12px;border-radius:4px;background:var(--sage)}
+ul.clean.no li::before{background:var(--pink2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dark h3{color:var(--pink)}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--gold2);color:#123F50;vertical-align:middle}
+.note{font-size:15px;color:var(--muted)}
+.missing{display:inline-block;font-size:14px;font-weight:700;color:var(--warn);background:#E8F7FB;border-radius:8px;padding:2px 10px;margin-top:6px}
+.wa{background:var(--sage2);border-radius:16px 16px 4px 16px;padding:14px 16px;white-space:pre-line;font-size:17px;margin:8px 0}
+
+/* placeholder */
+.placeholder{border:2px dashed var(--gold);background:#F4FBFD;border-radius:18px;padding:26px 24px;margin:14px 0;text-align:center}
+.placeholder h3{color:var(--warn);font-size:22px;margin-bottom:6px}
+.placeholder p{margin:0;color:var(--muted)}
+
+/* campaign tree */
+.tree{display:grid;gap:10px}
+.node{border-radius:16px;padding:14px 18px;border:1px solid var(--line);background:#fff}
+.node.l1{background:var(--ink);color:#fff}
+.node.l1 small,.node.l2 small{display:block;opacity:.8;font-size:14px}
+.node.l2{background:var(--pink);border-color:var(--pink2);margin-inline-start:28px}
+.ads4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-inline-start:56px}
+.ads4 .node{font-size:15px}.ads4 .node b{display:block}
+.lv{font-style:normal;display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--pink);color:var(--ink);font:800 14px 'Polin';float:right;margin-inline-end:10px}
+.node.l2 .lv{background:var(--ink);color:var(--pink)}
+.lv3{margin-inline-start:56px;display:flex;align-items:center;font-size:15px}.lv3 .lv{background:var(--ink);color:var(--pink)}
+
+/* timeline */
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl li{position:relative;padding:0 34px 22px 0}
+.tl li::before{content:"";position:absolute;right:7px;top:8px;bottom:-8px;width:2px;background:var(--sage)}
+.tl li:last-child::before{display:none}
+.tl li::after{content:"";position:absolute;right:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--pink)}
+.tl b{display:block}
+.tl span{color:var(--muted);font-size:16px}
+
+/* form questions */
+.q{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.q:last-of-type{border:0}
+.q i{font-style:normal;font-family:'Leon';font-weight:800;color:var(--gold);min-width:26px}
+.q small{display:block;color:var(--muted);font-size:15px}
+
+/* ads */
+.adgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.adcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.adcard .media{background:var(--sage2);border-radius:14px;aspect-ratio:4/5;display:grid;place-items:center;text-align:center;color:var(--ink3);font-weight:700;padding:18px;margin-bottom:12px}
+.adcard h3{font-size:20px;margin-bottom:4px}
+.adcard p{margin:0;color:var(--muted);font-size:16px}
+.adrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin:0 0 22px}
+.adrow .num{font-size:14px;color:var(--muted);font-weight:700}
+.adrow h3{font-size:24px;margin:2px 0 12px}
+.adrow img,.adrow video{width:100%;border-radius:12px;display:block}
+.adrow video{max-width:340px;margin-inline:auto;background:#000}
+.ptext{white-space:pre-line;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:16px;line-height:1.6}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;margin-top:12px}
+.kv b{color:var(--ink3)}
+.strip{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory;grid-column:1/-1}
+.strip figure{flex:0 0 230px;margin:0;scroll-snap-align:start}
+.strip figcaption{font-size:14px;color:var(--muted);margin-top:6px;line-height:1.4}
+@media(max-width:760px){.adrow{grid-template-columns:1fr}}
+.approvebox{border:2px dashed var(--line);border-radius:18px;padding:22px;text-align:center;color:var(--muted);margin:20px 0}
+
+/* launch track */
+.launch{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;margin:-30px 0 10px;position:relative;box-shadow:0 10px 30px -18px rgba(1,30,40,.35)}
+.launch h3{font-size:20px;margin-bottom:14px}
+.track{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.track div{position:relative;text-align:center;font-size:14px;color:var(--muted);padding-top:34px}
+.track div::before{content:"";position:absolute;top:10px;right:0;left:0;height:6px;background:#dbe9ee;border-radius:3px}
+.track div::after{content:attr(data-n);position:absolute;top:0;right:50%;transform:translateX(50%);width:26px;height:26px;border-radius:50%;background:#dbe9ee;color:var(--muted);display:grid;place-items:center;font:800 13px 'Polin'}
+.track .done::before,.track .done::after{background:var(--ink);color:var(--pink)}
+.track .done::after{content:"✓"}
+.track .now{color:var(--ink);font-weight:800}
+.track .now::before{background:linear-gradient(to left,var(--ink) 50%,#dbe9ee 50%)}
+.track .now::after{background:var(--gold);color:#fff}
+
+/* pages */
+.page{display:none}.page.on{display:block}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:48px 0 30px;padding-top:22px;border-top:1px solid var(--line)}
+.pager button{appearance:none;font:800 18px 'Polin';padding:15px 26px;border-radius:14px;cursor:pointer;border:2px solid var(--ink)}
+.pager .nx{background:var(--ink);color:#fff;margin-inline-start:auto}
+.pager .nx small{display:block;font:400 13px 'Polin';color:var(--pink)}
+.pager .pv{background:transparent;color:var(--ink)}
+/* review mode (Roni only, ?review=1) */
+body.rv .send{display:none!important}
+.rvbar{background:#ffd36b;color:#3a2600;text-align:center;font:700 15px 'Polin';padding:8px 12px}
+body.rv [data-rv]{cursor:pointer;border-radius:6px;transition:background .15s}
+body.rv [data-rv]:hover{background:rgba(255,211,107,.35)}
+body.rv [data-note]{background:#fff1a8!important;box-shadow:inset -4px 0 0 #e0a800;position:relative}
+body.rv [data-note]::after{content:attr(data-note);position:absolute;top:-10px;left:-10px;width:24px;height:24px;border-radius:50%;background:#e0a800;color:#fff;font:800 13px/24px 'Polin';text-align:center}
+.rvbox{margin:8px 0 14px;background:#fffbe6;border:2px solid #e0a800;border-radius:14px;padding:12px;color:var(--ink)}
+.rvbox small{display:block;color:var(--muted);margin-bottom:6px}
+.rvbox textarea{width:100%;min-height:80px;font:400 16px/1.5 'Polin';padding:10px;border-radius:10px;border:1px solid #e0c060}
+.rvbox .row{display:flex;gap:8px;margin-top:8px}
+.rvbox button,.rvpanel button{font:700 14px 'Polin';padding:8px 14px;border-radius:10px;border:0;background:var(--ink);color:#fff;cursor:pointer}
+.rvbox button.ghost,.rvpanel button.ghost{background:#eee;color:var(--ink)}
+.rvpanel{position:fixed;left:16px;bottom:16px;z-index:50;width:min(360px,calc(100vw - 32px));max-height:55vh;overflow:auto;background:#fff;border:2px solid #e0a800;border-radius:16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4);padding:14px;font-size:14px}
+.rvpanel h4{margin:0 0 6px;font:800 16px 'Polin'}
+.rvpanel ol{margin:8px 0;padding-inline-start:20px}
+.rvpanel li{margin:8px 0;cursor:pointer}.rvpanel li small{display:block;color:var(--muted)}
+.rvpanel.min ol,.rvpanel.min .hint{display:none}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;text-align:center}
+footer{padding:40px 0 60px;color:var(--muted);font-size:14px;text-align:center}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .cards{grid-template-columns:1fr 1fr}
+  .two,.adgrid{grid-template-columns:1fr}
+  .ads4{grid-template-columns:1fr 1fr;margin-inline-start:28px}
+  .lv3{margin-inline-start:28px}
+  .node.l2{margin-inline-start:14px}
+  .logo{height:18px}
+  .prog li button{font-size:0;padding-top:4px}.prog li.cur button{font-size:12px}.where span{display:none}
+}
+@media print{.top,.pager{display:none}.page{display:block}}
+.adblock{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;margin:22px 0 30px}
+.adhead{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:16px}
+.adhead h3{font-size:26px}
+.adgrid{display:grid;grid-template-columns:340px 1fr;gap:26px;align-items:start}
+.phone{background:#fff;border:1px solid #dfe7ea;border-radius:16px;overflow:hidden;font-family:Arial,'Polin',sans-serif;font-size:14px;color:#111;box-shadow:0 12px 34px -20px rgba(1,30,40,.5)}
+.ph-top{display:flex;align-items:center;gap:10px;padding:10px 12px}
+.ph-av{width:34px;height:34px;border-radius:50%;background:#DFE5E7;display:grid;place-items:end center;overflow:hidden;flex:none}.ph-av svg{width:100%;height:100%;display:block}
+.ph-top b{display:block;font-size:14px}.ph-top small{color:#777;font-size:12px}
+.ph-text{padding:0 12px 10px;white-space:pre-line;line-height:1.5;max-height:7.6em;overflow:hidden;position:relative;cursor:pointer}
+.ph-text.open{max-height:none}
+.ph-text:not(.open)::after{content:"... עוד";position:absolute;left:12px;bottom:0;background:#fff;color:#777;padding-right:6px}
+.ph-media{background:var(--ink);aspect-ratio:9/16;display:grid;place-items:center;color:var(--pink2);text-align:center;padding:20px;position:relative}
+.ph-media.feed{aspect-ratio:4/5}
+.ph-media video,.ph-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-media .ph-ph{font:600 16px/1.5 'Polin'}
+.ph-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:#f2f4f5}
+.ph-bar b{display:block;font-size:14px}.ph-bar small{color:#666;font-size:12px;display:block}
+.ph-btn{flex:none;background:#e4e6eb;border-radius:8px;padding:7px 12px;font-weight:700;font-size:13px}
+.copy dt{font-weight:800;font-size:15px;color:var(--ink3);margin-top:14px}
+.copy dt:first-child{margin-top:0}
+.copy dd{margin:4px 0 0;white-space:pre-line}
+.copy .cnt{font-weight:400;color:var(--muted);font-size:13px}
+.why{font-size:14px;color:var(--muted);background:var(--paper);border-radius:12px;padding:10px 14px;margin-top:14px}
+
+.approve{margin-top:22px;border-top:2px dashed var(--line);padding-top:18px}
+.approve h4{margin:0 0 10px;font:800 18px 'Polin'}
+.choice{display:flex;gap:10px;flex-wrap:wrap}
+.choice button{appearance:none;font:700 16px 'Polin';padding:11px 20px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.choice button[aria-pressed=true].yes{background:var(--ok);border-color:var(--ok);color:#fff}
+.choice button[aria-pressed=true].fix{background:var(--ink);border-color:var(--ink);color:#fff}
+.approve textarea{width:100%;min-height:96px;margin-top:12px;font:400 17px/1.5 'Polin';padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);resize:vertical}
+.approve textarea:focus,.choice button:focus-visible,.tab:focus-visible{outline:3px solid var(--pink2);outline-offset:2px}
+.saved{font-size:13px;color:var(--ok);margin-top:6px;min-height:18px}
+
+.send{position:sticky;bottom:0;background:linear-gradient(transparent,var(--paper) 30%);padding:26px 0 18px;z-index:10}
+.send .bar{background:var(--ink);color:#fff;border-radius:18px;padding:14px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.send .bar span{color:var(--pink2);font-size:15px}
+.send button{appearance:none;border:0;background:#25D366;color:#04210f;font:800 17px 'Polin';padding:12px 22px;border-radius:12px;cursor:pointer}
+.send button:disabled{opacity:.45;cursor:not-allowed}
+.send .bar span.err{color:#ffb4a8;font-weight:700}
+.howto{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px 20px;margin:0 0 26px}
+.howto h3{margin:0 0 4px;font:800 20px 'Polin'}
+.howto p{margin:0 0 12px;color:var(--muted)}
+.howto ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;counter-reset:h}
+.howto li{counter-increment:h;background:var(--paper);border-radius:12px;padding:12px;font-weight:700;display:flex;gap:10px;align-items:center}
+.howto li::before{content:counter(h);flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 14px 'Polin'}
+@media(max-width:640px){.howto ol{grid-template-columns:1fr}}
+.adhead{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.st{font:700 13px 'Polin';padding:5px 12px;border-radius:99px;background:#FFF1D6;color:var(--warn);white-space:nowrap}
+.st.ok{background:#DDF3E8;color:var(--ok)}.st.fix{background:var(--ink);color:#fff}
+.adblock.missing .approve{outline:3px solid #d93a2b;outline-offset:8px;border-radius:12px}
+.adblock .need{display:none;color:#d93a2b;font-weight:700;margin-top:8px}
+.adblock.missing .need{display:block}
+.sent{background:#DDF3E8;border:2px solid var(--ok);border-radius:18px;padding:18px 20px;margin:0 0 26px}
+.sent h3{margin:0 0 4px;font:800 20px 'Polin';color:var(--ok)}
+.sent p{margin:0 0 10px;color:var(--muted)}
+.sent ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.sent li{background:#fff;border-radius:12px;padding:10px 14px}
+.sent li small{display:block;color:var(--muted);white-space:pre-wrap;margin-top:4px}
+.ph-car{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 12px 10px;direction:rtl}
+.ph-card{flex:0 0 78%;scroll-snap-align:start;border:1px solid #dfe7ea;border-radius:10px;overflow:hidden;background:#fff}
+.ph-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.ph-card div{padding:8px 10px;font-size:13px;font-weight:700;line-height:1.35;min-height:44px}
+.copy .scr{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.ph-media .ph-ph{white-space:pre-line}
+
+
+/* הגדלת מודעה */
+.ph-media,.ph-card{position:relative}
+.ph-media img,.ph-card img{cursor:zoom-in}
+.zoombtn{position:absolute;top:8px;left:8px;z-index:3;border:0;border-radius:20px;background:rgba(20,20,20,.62);color:#fff;font:600 13px/1 inherit;padding:7px 11px;cursor:pointer;display:flex;align-items:center;gap:5px}
+.zoombtn svg{width:14px;height:14px}
+.lb{position:fixed;inset:0;z-index:999;background:rgba(10,10,10,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lb.on{display:flex}
+.lb img,.lb video{max-width:min(94vw,1080px);max-height:90vh;width:auto;height:auto;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5);background:#000}
+.lb .x{position:absolute;top:14px;left:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#111;font-size:26px;line-height:44px;cursor:pointer}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.9);font-size:26px;cursor:pointer}
+.lb .nav.prev{right:16px}.lb .nav.next{left:16px}
+.lb .cap{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#fff;font-size:15px}
+.changes{background:#FFF8E6;border:1px solid #F0D9A0;border-radius:14px;padding:12px 16px;margin:0 0 16px}
+.changes h4{margin:0 0 6px;font:800 15px 'Polin'}
+.changes ul{margin:0;padding-inline-start:18px}.changes li{margin:3px 0;font-size:15px}
+.stories{margin:18px 0 0}.stories h4{margin:0 0 4px;font:800 16px 'Polin'}.stories p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.st-row{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px}
+.st-row img{width:118px;aspect-ratio:9/16;object-fit:cover;border-radius:10px;cursor:zoom-in;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.page{display:block}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap topbar">
+    <img class="logo" src="logo.svg" alt="רוני זקן">
+    <div class="where"><b>מודעות לאישור</b><span>סבב 2 · 03.12.2026</span></div>
+  </div>
+</header>
+<main id="app">
+<div class="page on">
+  <div class="hero" style="padding-bottom:46px">
+    <div class="wrap">
+      <span class="eyebrow">נעמי אדלר · סבב תיקונים 2</span>
+      <h1>3 מודעות<br><span>אחרי התיקונים שלך</span></h1>
+      <p>עדכנתי את כל מה שביקשת. בכל מודעה כתוב בדיוק מה השתנה. לחיצה על הטקסט בתצוגה פותחת אותו במלואו, ולחיצה על תמונה מגדילה אותה. בסוף לוחצים "שליחה לרוני" והכל מגיע אליי בוואטסאפ.</p>
+    </div>
+  </div>
+  <div class="wrap"><div class="howto">
+    <h3>מה צריך לעשות כאן</h3>
+    <p>זה לוקח כמה דקות:</p>
+    <ol>
+      <li>לעבור על 3 המודעות</li>
+      <li>לסמן בכל מודעה "מאשרת" או "רוצה לשנות"</li>
+      <li>ללחוץ על הכפתור "שליחה לרוני"</li>
+    </ol>
+  </div></div>
+  <div class="wrap"><div class="changes"><h4>סרטון הדיבור (מודעה 4)</h4><ul><li>מחכה לצילום ב-13.12. כשיהיה סרטון אוסיף אותו כאן.</li></ul></div></div>
+  <div class="wrap" id="sentbox"></div>
+  <div class="wrap" id="adlist"></div>
+  <div class="send"><div class="wrap"><div class="bar">
+    <span id="sendmsg">סמני אישור או תיקון לכל מודעה</span>
+    <button id="sendbtn" disabled>שליחה לרוני בוואטסאפ</button>
+  </div></div></div>
+</div>
+</main>
+<footer>רוני זקן · שיווק ממומן ודפי נחיתה</footer>
+<script>
+const RONI_WA = '972543999986';
+const PAGE = 'נעמי אדלר | עיצוב פורח';
+let ADS = [], CAMPAIGN = '';
+const CLIENT = 'naomi';
+// אישורים נשמרים גם בענן כדי שיופיעו אצל רוני במערכת. כתיבה בלבד: אי אפשר לקרוא מכאן אישורים.
+const SB_URL = 'https://iidvpeibhwqakdpdzjzj.supabase.co';
+const SB_KEY = 'sb_publishable_usx2kygkgPH8wntb-lo9AA_ym0Xm_Vd';
+
+const KEY = 'naomi-approvals-v2';
+const state = JSON.parse(localStorage.getItem(KEY) || '{}');
+const save = () => localStorage.setItem(KEY, JSON.stringify(state));
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function render(){
+  document.getElementById('adlist').innerHTML = ADS.map(a => `
+  <article class="adblock" id="ad-${a.id}">
+    <div class="adhead"><h3>${a.title}</h3><span class="st" id="st-${a.id}"></span></div>
+    <div class="adgrid">
+      <div class="phone">
+        <div class="ph-top"><span class="ph-av" aria-hidden="true"><svg viewBox="0 0 34 34"><circle cx="17" cy="13" r="6.2" fill="#fff"/><path d="M5 34c0-7.2 5.4-11.6 12-11.6S29 26.8 29 34z" fill="#fff"/></svg></span><div><b>${PAGE}</b><small>ממומן</small></div></div>
+        <div class="ph-text" onclick="this.classList.toggle('open')">${esc(a.primary)}</div>
+        ${a.kind==='carousel' ? `<div class="ph-car">${a.media.map((m,i)=>`<div class="ph-card"><img src="${m}" alt="" data-lb="${a.id}" data-i="${i}"><button class="zoombtn" data-lb="${a.id}" data-i="${i}" type="button" aria-label="הגדלה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>הגדלה</button><div>${esc(a.cards[i])}</div></div>`).join('')}</div>` : `<div class="ph-media ${a.kind==='feed'?'feed':''}" data-src="${a.media}" data-kind="${a.kind}"><span class="ph-ph">${a.placeholder}</span></div>`}
+        <div class="ph-bar"><div><small>טופס מיידי</small><b>${esc(a.headline)}</b><small>${esc(a.desc)}</small></div><span class="ph-btn">${a.button}</span></div>
+      </div>
+      <div>
+        ${a.changes?`<div class="changes"><h4>מה השתנה מהסבב הקודם</h4><ul>${a.changes.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>`:''}
+        <dl class="copy">
+          <dt>טקסט ראשי</dt><dd>${esc(a.primary)}</dd>
+          <dt>כותרת <span class="cnt">(${a.headline.length} תווים)</span></dt><dd>${esc(a.headline)}</dd>
+          <dt>תיאור <span class="cnt">(${a.desc.length} תווים)</span></dt><dd>${esc(a.desc)}</dd>
+          <dt>כפתור</dt><dd>${a.button}</dd>
+          ${a.cards?`<dt>כותרות הכרטיסים</dt><dd>${a.cards.map((c,i)=>(i+1)+'. '+esc(c)).join('\n')}</dd>`:''}
+          ${a.script?`<dt>תסריט לצילום</dt><dd class="scr">${esc(a.script)}</dd>`:''}
+        </dl>
+      </div>
+    </div>
+    ${a.stories?`<div class="stories"><h4>גרסת סטורי ורילס (לאורך)</h4><p>ככה הכרטיסים יוצגו בסטורי. לחיצה מגדילה.</p><div class="st-row">${a.stories.map((s,i)=>`<img src="${s}" alt="" data-lb="${a.id}" data-set="st" data-i="${i}">`).join('')}</div></div>`:''}
+    <div class="approve">
+      <h4>מה דעתך?</h4>
+      <div class="choice">
+        <button class="yes" data-id="${a.id}" data-v="ok" aria-pressed="${state[a.id]?.v==='ok'}">✓ מאשרת</button>
+        <button class="fix" data-id="${a.id}" data-v="fix" aria-pressed="${state[a.id]?.v==='fix'}">רוצה לשנות</button>
+      </div>
+      <textarea data-id="${a.id}" placeholder="מה לשנות? אפשר גם לכתוב הערה על מודעה שאישרת">${esc(state[a.id]?.note||'')}</textarea>
+      <div class="need" id="nd-${a.id}"></div>
+      <div class="saved" id="sv-${a.id}"></div>
+    </div>
+  </article>`).join('');
+
+  // load media only if file exists
+  document.querySelectorAll('.ph-media').forEach(el => {
+    const src = el.dataset.src, ph = el.innerHTML;
+    const m = el.dataset.kind==='reel' ? document.createElement('video') : document.createElement('img');
+    const zb=()=>{const b=document.createElement('div');b.innerHTML=ZB;const btn=b.firstChild;btn.dataset.src=src;btn.dataset.kind=el.dataset.kind;el.appendChild(btn);};
+    if(m.tagName==='VIDEO'){ m.controls=true; m.playsInline=true; m.preload='metadata'; m.onloadedmetadata=()=>{el.innerHTML='';el.appendChild(m);zb();}; }
+    else { m.alt='המודעה המעוצבת'; m.dataset.src=src; m.onload=()=>{el.innerHTML='';el.appendChild(m);zb();}; }
+    m.src = src;
+  });
+  update();
+}
+
+function problem(a){
+  const s = state[a.id] || {};
+  if(!s.v) return 'צריך לסמן "מאשר" או "רוצה לשנות"';
+  if(s.v==='fix' && !(s.note||'').trim()) return 'כתבי בתיבה מה לשנות';
+  return null;
+}
+function showSent(){
+  const box = document.getElementById('sentbox'), x = state._sent;
+  if(!box) return;
+  if(!x){ box.innerHTML=''; return; }
+  box.innerHTML = `<div class="sent"><h3>נשלח לרוני ✓</h3>
+    <p>שלחת ב-${x.at}. זה מה ששלחת (נשמר כאן גם אם תסגרי את העמוד). אפשר לשנות ולשלוח שוב.</p>
+    <ul>${x.items.map(i=>`<li><b>${esc(i.t)}: ${i.v}</b>${i.n?`<small>${esc(i.n)}</small>`:''}</li>`).join('')}</ul></div>`;
+}
+function update(){
+  const done = ADS.filter(a => state[a.id]?.v).length;
+  const c=document.getElementById('cnt'); if(c) c.textContent = `${done}/${ADS.length}`;
+  const btn = document.getElementById('sendbtn');
+  btn.disabled = false;
+  ADS.forEach(a => {
+    const v = state[a.id]?.v, el = document.getElementById('st-'+a.id);
+    if(!el) return;
+    el.className = 'st' + (v==='ok'?' ok':v==='fix'?' fix':'');
+    el.textContent = v==='ok' ? 'אושרה' : v==='fix' ? 'יש תיקונים' : 'ממתינה לסימון שלך';
+    const card = document.getElementById('ad-'+a.id);
+    if(card.classList.contains('missing') && problem(a)===null) card.classList.remove('missing');
+  });
+  const m = document.getElementById('sendmsg');
+  m.classList.remove('err');
+  m.textContent = done === ADS.length
+    ? 'הכל מסומן. אפשר לשלוח'
+    : `סימנת ${done} מתוך ${ADS.length} מודעות. צריך לסמן את כולן כדי לשלוח`;
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('.choice button');
+  if(b){
+    const id = b.dataset.id;
+    const off = state[id]?.v === b.dataset.v;
+    state[id] = {...(state[id]||{}), v: off ? null : b.dataset.v}; save();
+    b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', !off && x===b));
+    if(!off && b.dataset.v==='fix') b.closest('.approve').querySelector('textarea').focus();
+    update();
+  }
+
+});
+document.addEventListener('input', e => {
+  const ta = e.target.closest('textarea[data-id]');
+  if(!ta) return;
+  const id = ta.dataset.id;
+  state[id] = {...(state[id]||{}), note:ta.value}; save();
+  document.getElementById('sv-'+id).textContent = 'נשמר';
+});
+document.getElementById('sendbtn').addEventListener('click', () => {
+  const bad = ADS.filter(a => problem(a));
+  ADS.forEach(a => {
+    const pr = problem(a), card = document.getElementById('ad-'+a.id);
+    card.classList.toggle('missing', !!pr);
+    document.getElementById('nd-'+a.id).textContent = pr || '';
+  });
+  if(bad.length){
+    const m = document.getElementById('sendmsg');
+    m.classList.add('err');
+    m.textContent = bad.length===1 ? `חסר עוד סימון ב${bad[0].title}` : `חסרים עוד ${bad.length} סימונים. סימנתי לך באדום איפה`;
+    document.getElementById('ad-'+bad[0].id).scrollIntoView({behavior:'smooth',block:'center'});
+    return;
+  }
+  const lines = ['היי רוני, עברתי על המודעות (סבב 2)',''];
+  ADS.forEach(a => {
+    const s = state[a.id] || {};
+    const v = s.v==='ok' ? 'מאשרת' : 'רוצה לשנות';
+    lines.push(`*${a.title}*: ${v}`);
+    if(s.note && s.note.trim()) lines.push(s.note.trim());
+    lines.push('');
+  });
+  const d = new Date();
+  state._sent = {at: d.toLocaleDateString('he-IL')+' בשעה '+d.toLocaleTimeString('he-IL',{hour:'2-digit',minute:'2-digit'}),
+    items: ADS.map(a => ({t:a.title, v: state[a.id].v==='ok'?'מאשרת':'רוצה לשנות', n:(state[a.id].note||'').trim()}))};
+  save(); showSent();
+  const batch = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()));
+  fetch(SB_URL+'/rest/v1/ad_approvals',{method:'POST',keepalive:true,
+    headers:{'apikey':SB_KEY,'Content-Type':'application/json','Prefer':'return=minimal'},
+    body:JSON.stringify(ADS.map(a=>({batch, client:CLIENT, campaign:CAMPAIGN, ad_id:a.id, ad_title:a.title,
+      verdict:state[a.id].v, note:(state[a.id].note||'').trim()||null})))}).catch(()=>{});
+  window.open(`https://wa.me/${RONI_WA}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank');
+});
+const start = d => { const c=d.campaigns[0]; ADS=c.ads; CAMPAIGN=c.id; render(); showSent(); };
+fetch('ads-v2.json',{cache:'no-store'}).then(r=>r.json()).then(start);
+</script>
+
+
+
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="x" aria-label="סגירה">×</button><button class="nav prev" aria-label="הקודם">›</button><button class="nav next" aria-label="הבא">‹</button><div id="lbin"></div><div class="cap" id="lbcap"></div></div>
+<script>
+const ZB = '<button class="zoombtn" type="button" aria-label="הגדלה"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>הגדלה</button>';
+(function(){
+  const lb=document.getElementById('lb'), inn=document.getElementById('lbin'), cap=document.getElementById('lbcap');
+  let list=[], idx=0;
+  function show(){
+    const it=list[idx]; inn.innerHTML='';
+    const m=document.createElement(it.kind==='reel'?'video':'img');
+    m.src=it.src; if(m.tagName==='VIDEO'){m.controls=true;m.autoplay=true;m.playsInline=true;}
+    inn.appendChild(m);
+    cap.textContent = list.length>1 ? (idx+1)+' / '+list.length+(it.cap?' · '+it.cap:'') : '';
+    lb.querySelectorAll('.nav').forEach(b=>b.style.display=list.length>1?'':'none');
+  }
+  function open(l,i){ list=l; idx=i; show(); lb.classList.add('on'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('on'); inn.innerHTML=''; document.body.style.overflow=''; }
+  document.addEventListener('click',e=>{
+    if(document.body.classList.contains('rv')) return;
+    const t=e.target.closest('[data-lb],.ph-media .zoombtn,.ph-media img');
+    if(!t) return;
+    e.preventDefault(); e.stopPropagation();
+    if(t.dataset.lb){
+      const a=ADS.find(x=>x.id==t.dataset.lb);
+      const arr=t.dataset.set==='st'?a.stories:a.media; open(arr.map((s,i)=>({src:s,kind:'img',cap:a.cards?.[i]})), +t.dataset.i);
+    } else {
+      open([{src:t.dataset.src, kind:t.dataset.kind}],0);
+    }
+  });
+  lb.addEventListener('click',e=>{
+    if(e.target.closest('.x')||e.target===lb) return close();
+    if(e.target.closest('.next')){ idx=(idx+1)%list.length; show(); }
+    if(e.target.closest('.prev')){ idx=(idx-1+list.length)%list.length; show(); }
+  });
+  document.addEventListener('keydown',e=>{ if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close(); if(e.key==='ArrowLeft'){idx=(idx+1)%list.length;show();} if(e.key==='ArrowRight'){idx=(idx-1+list.length)%list.length;show();} });
+})();
+</script>
+</body>
+</html>
